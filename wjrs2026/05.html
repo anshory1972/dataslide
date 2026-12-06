@@ -7,7 +7,7 @@
 <meta property="og:title" content="Is West Java trapped in informality?">
 <meta property="og:description" content="Keynote, 5th West Java Research Summit 2026, 8 December 2026. Arief Anshory Yusuf, Universitas Padjadjaran.">
 <meta property="og:url" content="https://anshory1972.github.io/dataslide/wjrs2026/">
-<meta property="og:image" content="https://anshory1972.github.io/dataslide/wjrs2026/preview-2d345c9d.jpg">
+<meta property="og:image" content="https://anshory1972.github.io/dataslide/wjrs2026/preview-54a18ef4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="675">
 <meta name="twitter:card" content="summary_large_image">
@@ -88,7 +88,7 @@
   .is-fs.idle .dnav { opacity:0; pointer-events:none; }
   @media print { .dnav { display:none; } }
 </style>
-<div class="dnav"><a href="04.html" class="" aria-label="Previous slide">&#8249;</a><a href="06.html" class="" aria-label="Next slide">&#8250;</a><a href="#" class="dfs" aria-label="Full screen (F)" title="Full screen (F)"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="fs-in" d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/><path class="fs-out" d="M6 2v4H2M14 6h-4V2M10 14v-4h4M2 10h4v4"/></svg></a></div>
+<div class="dnav"><a href="index.html" class="" aria-label="Title slide (Home)" title="Title slide (Home)"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 8 3l5.5 4.5M4 6.5V13h3v-3.5h2V13h3V6.5"/></svg></a><a href="04.html" class="" aria-label="Previous slide">&#8249;</a><a href="06.html" class="" aria-label="Next slide">&#8250;</a><a href="#" class="dfs" aria-label="Full screen (F)" title="Full screen (F)"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="fs-in" d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/><path class="fs-out" d="M6 2v4H2M14 6h-4V2M10 14v-4h4M2 10h4v4"/></svg></a></div>
 <script id="deck-nav">
   (function () {
     const prev = '04.html', next = '06.html';
@@ -128,11 +128,13 @@
         const n = window.deckShell.contentWindow.deckNav || {};
         if (n.next && ['ArrowRight','PageDown',' '].includes(e.key)) window.deckShell.contentWindow.location.href = n.next;
         if (n.prev && ['ArrowLeft','PageUp','Backspace'].includes(e.key)) window.deckShell.contentWindow.location.href = n.prev;
+        if (e.key === 'Home') window.deckShell.contentWindow.location.href = 'index.html';
         if (e.key === 'f' || e.key === 'F') toggleFS();
         return;
       }
       if (['ArrowRight','PageDown',' '].includes(e.key)) go(next);
       if (['ArrowLeft','PageUp','Backspace'].includes(e.key)) go(prev);
+      if (e.key === 'Home' && prev) go('index.html');
       if (e.key === 'f' || e.key === 'F') toggleFS();
     });
     let x0 = null, y0 = null, x1 = null, y1 = null;
