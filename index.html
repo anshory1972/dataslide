@@ -161,6 +161,14 @@
   .view > .section-head:first-child { margin-top: 1.4rem; }
   li.card .date { display:none; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:.75rem; color:var(--muted); margin-left:.5rem; }
   #by-date li.card .date { display:inline; }
+
+  /* preview picture at the top of each card, in the shape of a WhatsApp link preview (1200 x 630) */
+  li.card .thumb {
+    display: block; width: calc(100% + 2.8rem); max-width: none; height: auto;
+    aspect-ratio: 1200 / 630; object-fit: cover;
+    margin: -1.1rem -1.3rem .95rem -1.5rem;
+    border-bottom: 1px solid var(--rule); background: var(--paper);
+  }
 </style>
 </head>
 <body>
@@ -186,71 +194,85 @@
   </div>
   <ul class="cards">
     <li class="card" data-date="2026-12-03"><a href="kepri2026/">
+      <img class="thumb" src="kepri2026/preview-b5b2c1a8.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; Bahasa Indonesia</span>
       <h3>Potensi Ekonomi Kepri dan Strategi Pengentasan Kemiskinan di Wilayah Kepulauan</h3>
       <p>Pertumbuhan, pekerjaan, upah, kemiskinan dan ketimpangan Kepri dibandingkan Indonesia dan Jawa, kabupaten dan kota di kepulauan, simulasi CGE IndoTERM untuk empat sektor, dan enam rekomendasi. 31 slide dengan PDF. Webinar BPS Provinsi Kepulauan Riau, 3 Desember 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-18"><a href="lpdp2026/">
+      <img class="thumb" src="lpdp2026/og-cover-e673f9c2.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Making Development More Inclusive through Digitalization of Social Protection</h3>
       <p>From the old grow-first view to digital public infrastructure: the kerosene-to-LPG reform, targeting errors in social assistance, the Bali pilot evaluation, energy subsidy reform and the climate dilemma. Slides with a phone reading version and PDF. LPDP Career Monitoring, Kementerian Keuangan, 18 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-18"><a href="kanopi2026/">
+      <img class="thumb" src="thumbs/kanopi2026-5aa7d6b6.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Keynote &middot; English</span>
       <h3>Making Social Protection Inclusive and Sustainable</h3>
       <p>Social protection as an investment in growth, Indonesia&rsquo;s low spending on social assistance, targeting errors of PKH, BPNT, PBI and PIP, how digital public infrastructure can help, and moving energy subsidies to direct assistance. Nine slides. KANOPI FEB Universitas Indonesia, 18 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-11"><a href="dev-env-synergy.html">
+      <img class="thumb" src="thumbs/dev-env-synergy-b54122d0.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Note &middot; English</span>
       <h3>Development and Environment Synergy</h3>
       <p>Indonesian policies that reduced poverty and improved the environment at the same time, from the 2007 kerosene-to-LPG conversion to village forests and energy subsidy reform, with the peer-reviewed evidence behind each. ESCAP Committee on Social Development, Bangkok, 11 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-15"><a href="jdse-sustainable-research.html">
+      <img class="thumb" src="jdse-sustainable-research-og-dbc50804.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Sustainable Economy and Finance Research: Trends, Journals, and a Place for JDSE</h3>
       <p>Research trends, the main journals, and Indonesia&rsquo;s position in sustainable economy and finance research, measured on OpenAlex and Scopus, for the Bank Indonesia Institute workshop on the new JDSE journal, 15 October 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-14"><a href="me-missing-arrow.html">
+      <img class="thumb" src="me-missing-arrow-og-a0b7d0d7.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Discussant notes &middot; English</span>
       <h3>Before Monitoring: the Missing Arrow from Idea to Programme</h3>
       <p>What the UK Green and Magenta Books require before a programme exists, three MBG claims and what the evidence says, and the DPI pilot in Bali. DEN brownbag on M&amp;E strategy, 14 October 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-14"><a href="satu-dana-perlinsos.html">
+      <img class="thumb" src="satu-dana-perlinsos-og-9a8be1d1.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Consolidating and Integrating Social Protection</h3>
       <p>Rp508 trillion a year, but three of four target households miss out and most of the money is price subsidies. What integration and consolidation mean for Satu Dana. BP Taskin coordination meeting, 14 October 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-14"><a href="satu-dana-perlinsos-id.html">
+      <img class="thumb" src="thumbs/satu-dana-perlinsos-id-b4b4720b.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Paparan &middot; Bahasa Indonesia</span>
       <h3>Konsolidasi dan Integrasi Perlindungan Sosial</h3>
       <p>Rp508 triliun per tahun, tetapi tiga dari empat rumah tangga sasaran tidak menerima dan sebagian besar dana berupa subsidi harga. Arti integrasi dan konsolidasi bagi Satu Dana. Rapat Koordinasi BP Taskin, 14 Oktober 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-15"><a href="jabar-poverty.html">
+      <img class="thumb" src="jabar-poverty-og-10153da3.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Poverty in West Java: Current Issues</h3>
       <p>Growth and official poverty since 2000, West Java on the World Bank income scale, poverty at the $4.20 and $8.30 lines, sector growth, falling formal employment, minimum wages and social protection. BPS Jawa Barat, November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-15"><a href="jabar-poverty-id.html">
+      <img class="thumb" src="jabar-poverty-id-og-18a0eb60.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; Bahasa Indonesia</span>
       <h3>Kemiskinan di Jawa Barat: Isu-Isu Terkini</h3>
       <p>Pertumbuhan dan kemiskinan resmi sejak 2000, Jawa Barat pada skala pendapatan Bank Dunia, kemiskinan pada garis $4.20 dan $8.30, pertumbuhan sektor, penurunan pekerja formal, upah minimum, dan perlindungan sosial. BPS Jawa Barat, November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-08-13"><a href="dpi-smg.html">
+      <img class="thumb" src="dpi-smg-og.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>Digitalising Social Protection</h3>
       <p>How much of Indonesia's social assistance reaches the households it is meant for, why the gap exists, and what digitalisation can and cannot fix.</p>
     </a></li>
     <li class="card" data-date="2026-08-23"><a href="mbg-poverty.html">
+      <img class="thumb" src="thumbs/mbg-poverty-33b00cb0.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>Fiscal Incidence of Free School Meals</h3>
       <p>What Indonesia's free school meals programme is worth to the households that receive it, and how it sits against the transfers alongside it.</p>
     </a></li>
     <li class="card" data-date="2026-08-22"><a href="micro-pmt.html">
+      <img class="thumb" src="thumbs/micro-pmt-dc425c0d.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Teaching</span>
       <h3>Predicting Welfare</h3>
       <p>A teaching case in applied microeconometrics. One real targeting model, 1.02 million households, and what it shows about prediction versus inference.</p>
     </a></li>
     <li class="card" data-date="2026-09-23"><a href="job-quality.html">
+      <img class="thumb" src="thumbs/job-quality-66f3f837.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>The Quality of Indonesia's New Jobs</h3>
       <p>Indonesia added 1.9 million jobs in the year to August 2025 and 1.7 million were part-time. Four measures of job quality, straight from the BPS Web API.</p>
@@ -262,56 +284,67 @@
   </div>
   <ul class="cards">
     <li class="card" data-date="2026-12-12"><a href="https://sdgcenter.unpad.ac.id/aay/produktivitas2026/index.html">
+      <img class="thumb" src="produktivitas2026/preview-6e7b3a14.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; Bahasa Indonesia</span>
       <h3>Produktivitas, Persaingan dan Upah</h3>
-      <p>Productivity depends on tools, technology, skills and the working environment, not only on effort. Poverty and productivity, Indonesia&rsquo;s TFP against other Asian economies, why productive small firms do not grow, how wages are set, and what government can do. 76 slides with PDF and a live audience survey. Webinar &ldquo;Membongkar Rahasia Perusahaan: Dari Data Menjadi Aksi&rdquo;, Direktorat Peningkatan Produktivitas, 12 December 2026.</p>
+      <p>Productivity depends on tools, technology, skills and the working environment, not only on effort. Poverty and productivity, Indonesia&rsquo;s TFP against other Asian economies, why productive small firms do not grow, how wages are set, and what government can do. 78 slides with PDF and a live audience survey. Webinar &ldquo;Membongkar Rahasia Perusahaan: Dari Data Menjadi Aksi&rdquo;, Direktorat Peningkatan Produktivitas, 12 December 2026.</p>
     </a></li>
     <li class="card" data-date="2026-12-08"><a href="wjrs2026/">
+      <img class="thumb" src="wjrs2026/preview-54a18ef4.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>West Java&rsquo;s Informality Trap</h3>
       <p>West Java added 5.7 million jobs in ten years; 7 in 10 were informal. What the national government, the province, districts and cities can do, and how governors should set the minimum wage. 21 slides with PDF. Keynote, 5th West Java Research Summit 2026 (BP2D Jawa Barat and CEDS Unpad), 8 December 2026.</p>
     </a></li>
     <li class="card" data-date="2026-12-08"><a href="iflp2026/">
+      <img class="thumb" src="iflp2026/preview-4b7c706d.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Indonesia's Informality Trap</h3>
       <p>Workers leave agriculture for informal, low-productivity services, not manufacturing. Informality rose in the cities, small firms do not grow, and few large firms export. 17 slides with PDF. Plenary 1, IFLP &amp; ICDSOS 2026 (Kemnaker and BPS), Jakarta, 8 December 2026.</p>
     </a></li>
     <li class="card" data-date="2026-11-30"><a href="aijobs2026/">
+      <img class="thumb" src="aijobs2026/preview-3601ffff.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>AI, Jobs and Young Indonesians</h3>
       <p>What the newest evidence on generative AI says about young workers&rsquo; jobs, pay and learning, and what policy can do. 19 slides with PDF and full-text references. Panel, Dies Natalis ke-69 FEB Unpad, 30 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-07-31"><a href="beyondgrowth.html">
+      <img class="thumb" src="og-preview.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>The Growth We Want</h3>
       <p>Why the old growth model stopped working for most people, and what a better one has to deliver. Charts built from primary sources.</p>
     </a></li>
     <li class="card" data-date="2026-08-23"><a href="structural-transformation.html">
+      <img class="thumb" src="structural-transformation-og.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>The Future of Regional Growth</h3>
       <p>Where growth actually comes from, how far Indonesia's regions still have to travel, and what evidence from Aceh and Kepulauan Riau shows.</p>
     </a></li>
     <li class="card" data-date="2026-08-22"><a href="transmigration-growth.html">
+      <img class="thumb" src="thumbs/transmigration-growth-f85f5bc7.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>Where Indonesia's Next Growth Will Come From</h3>
       <p>Evidence from three IndoTERM computable general equilibrium studies on growth strategy, downstreaming and regional structural transformation.</p>
     </a></li>
     <li class="card" data-date="2026-10-13"><a href="banten-statistics-day.html">
+      <img class="thumb" src="banten-statistics-day-og-334116e5.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Banten's Economy Is Growing. Are Its People Better Off?</h3>
       <p>Fast growth, low poverty and low inequality, but the lowest happiness in Indonesia. Falling real wages, insecure jobs and cities that make people richer but not happier. BPS Banten, National Statistics Day 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-13"><a href="banten-statistics-day-id.html">
+      <img class="thumb" src="thumbs/banten-statistics-day-id-b85e0c07.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; Bahasa Indonesia</span>
       <h3>Ekonomi Banten Tumbuh. Apakah Warganya Tambah Sejahtera?</h3>
       <p>Pertumbuhan pesat, kemiskinan dan ketimpangan rendah, tetapi kebahagiaan terendah di Indonesia. BPS Provinsi Banten, Hari Statistik Nasional 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-28"><a href="indonesia-year-of-shocks.html">
+      <img class="thumb" src="indonesia-year-of-shocks-og-243f3308.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Indonesia in a Year of Shocks</h3>
       <p>The 2026 shocks to Indonesia's economy, from oil prices and the rupiah to El Ni&ntilde;o, how the National Economic Council responded, and the no-regrets reforms it pushes. IDDRI, Paris, October 2026.</p>
     </a></li>
     <li class="card" data-date="2026-08-19"><a href="bsk-gateway-method.html">
+      <img class="thumb" src="bsk-gateway-method-og.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Method</span>
       <h3>The BSK Import Gateways, Simulated</h3>
       <p>Nine solved scenarios in a 23-commodity, 7-region IndoTERM model, and what rerouting imports to Bitung, Sorong and Kupang costs.</p>
@@ -323,21 +356,25 @@
   </div>
   <ul class="cards">
     <li class="card" data-date="2026-08-12"><a href="sdgs-alignment.html">
+      <img class="thumb" src="sdgs-alignment-og.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>SDGs Alignment of Research Strength</h3>
       <p>Whether Indonesia's university research strengths line up with the SDG goals its provinces are failing.</p>
     </a></li>
     <li class="card" data-date="2026-08-11"><a href="researchquality.html">
+      <img class="thumb" src="thumbs/researchquality-6afe8ccd.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>What the Quality Filter Reveals</h3>
       <p>978,546 Indonesian journal articles ranked twice, all journals against Q1 only, across 26 subject fields, testing whether publication counts tell you who does good research.</p>
     </a></li>
     <li class="card" data-date="2026-11-19"><a href="bei2026/">
+      <img class="thumb" src="bei2026/preview-89785619.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>The Credibility Revolution: Research Methods in Economics and Finance</h3>
       <p>How economics changed from correlation to research design, with one finance paper for each method, then big data, machine learning and AI in research. 36 slides with PDF. Indonesia Stock Exchange workshop, Jakarta, 19 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-10-10"><a href="single-authorship.html">
+      <img class="thumb" src="single-authorship-og-4d2503dd.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Data page</span>
       <h3>Single Authorship Is Still the Norm in the Humanities</h3>
       <p>In ten subfields, most articles in top-quarter journals have had one author in every year since 2000. OpenAlex data, three reasons with sources, and code to replicate.</p>
@@ -349,21 +386,25 @@
   </div>
   <ul class="cards">
     <li class="card" data-date="2026-11-25"><a href="djkn2026/">
+      <img class="thumb" src="djkn2026/preview-9068d907.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Talk &middot; English</span>
       <h3>Introduction to CGE Modeling and Its Application to Land-Cover Change and Ecosystem Valuation</h3>
       <p>What a CGE model is, a 2x2 worked example from equations to GEMPACK code, 29 published applications with full texts, and three land studies: the oil palm moratorium (IndoTERM), INDONESIA E3-L and GTAP-InVEST. 28 slides with PDF. DJKN webinar, Kementerian Keuangan, 25 November 2026.</p>
     </a></li>
     <li class="card" data-date="2026-09-20"><a href="welcome_trust01.html">
+      <img class="thumb" src="welcome_trust01-og.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Project</span>
       <h3>Health and Labour in the Energy Transition</h3>
       <p>Work package 2.3 of Financing a Just Green Transition. An economy-wide model of Indonesia, extended to represent health status and labour supply.</p>
     </a></li>
     <li class="card" data-date="2026-09-17"><a href="health-labour-module.html">
+      <img class="thumb" src="thumbs/health-labour-module-27874524.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Method</span>
       <h3>Health and Labour Module for IndoTERM</h3>
       <p>Implementation guide for the module. Three pieces of new work in six stages, each with a procedure, a verification condition and a completion gate.</p>
     </a></li>
     <li class="card" data-date="2026-09-18"><a href="monash-health-study.html">
+      <img class="thumb" src="thumbs/monash-health-study-7cd92e12.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">Study guide</span>
       <h3>MONASH-Health: A Study Guide</h3>
       <p>Verikios, Dixon, Rimmer and Harris (2013) in twenty study steps with self-tests: the labour-supply specification, the HILDA transition matrix, the model core and the results.</p>
@@ -375,11 +416,13 @@
   </div>
   <ul class="cards">
     <li class="card" data-date="2026-09-25"><a href="https://sdgcenter.unpad.ac.id/aay/dataslide/miktrik/lpm_logit_probit_en.pdf">
+      <img class="thumb" src="thumbs/lpm-logit-probit-8cc7a0e2.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">PDF &middot; English</span>
       <h3>Linear Probability, Logit and Probit</h3>
       <p>Eight true stories behind one S-shaped curve, ending with hands-on estimation in Stata.</p>
     </a></li>
     <li class="card" data-date="2026-09-25"><a href="https://sdgcenter.unpad.ac.id/aay/dataslide/miktrik/lpm_logit_probit_id.pdf">
+      <img class="thumb" src="thumbs/lpm-logit-probit-8cc7a0e2.jpg" alt="" loading="lazy" width="1200" height="630">
       <span class="kind">PDF &middot; Bahasa Indonesia</span>
       <h3>Model Probabilitas Linier, Logit, dan Probit</h3>
       <p>Delapan kisah nyata di belakang satu kurva berbentuk S, ditutup dengan latihan Stata.</p>
